@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Center of Whitefield | VPG × Veloscope</title><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="veloscope.png"><meta name="theme-color" content="#07111d"><meta name="robots" content="noindex,nofollow"><meta property="og:title" content="Center of Whitefield | VPG × Veloscope"><meta property="og:description" content="A 90-day launch proposal by Veloscope. Explore the campus in 3D or watch the narrated walkthrough."><meta property="og:image" content="./dusk.webp"><link rel="modulepreload" href="three.module.min.js"><link rel="modulepreload" href="campus.js"><style>dialog:not([open]){display:none!important}</style><link rel="stylesheet" href="style.css?v=15"><link rel="stylesheet" href="panels.css?v=15"></head><body>
+<header><a class="brand" href="#overview" aria-label="VPG × Veloscope"><span class="partners"><img class="vpgMark" src="vpg.png" width="180" height="85" alt="VPG"><i aria-hidden="true"></i><span class="veloLock"><img src="veloscope.png" width="42" height="42" alt=""><b>VELO<span>SCOPE</span></b></span></span></a>
+<nav><a href="#overview">Overview</a><a href="#E">3D Explorer</a><a href="#F">Launch Plan</a><a href="#I">Investment</a><a href="#M">Next steps</a></nav>
+<button class="outline" id="contents" aria-label="Chapters" aria-haspopup="dialog"><svg width="19" height="16" viewBox="0 0 19 16" stroke="currentColor"><path d="M0 2H19 M0 8H13 M0 14H19"/></svg>Chapters</button><div id="progress"></div></header>
+<canvas id="flight" aria-hidden="true"></canvas><canvas id="bloom" aria-hidden="true"></canvas><div id="veil"></div><button id="viewOnly" aria-pressed="false">View campus</button><main>
+<section id="overview">
+<div class="scene"><img fetchpriority="high" src="dusk.webp" class="active" alt="Illustrative view of the campus at dusk"><img src="garden.webp" alt="Concept garden"><img src="home.webp" alt="Concept interior"></div>
+<canvas aria-hidden="true"></canvas>
+<div class="intro"><div class="label">90-day launch partnership</div>
+<h1>Center of<br><em>Whitefield</em></h1>
+<p>How we’ll turn a first glimpse of VPG’s new campus into a visit to Whitefield.</p>
+<div class="actions"><a class="gold" href="#E">Explore in 3D <svg width="21" height="22" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 22 22"><path d="M11 1L21 6.5V16L11 21L1 16V6.5ZM1 6.5L11 12L21 6.5M11 12V21M6 4L16 9"/></svg></a><button id="play"><span class="circle">▶</span>Hear the pitch · 1:34</button></div></div>
+<div class="bottom"><div class="location"><svg width="18" height="21" viewBox="0 0 18 21" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 20Q1 12 1 9A8 8 0 1 1 17 9Q17 12 9 20Z"/><circle cx="9" cy="9" r="3"/></svg>Whitefield, Bengaluru</div><a class="scroll" href="#A"><i></i>Scroll to explore</a><div class="slides"><span id="count">01</span><div class="line"></div>03<button aria-label="Previous scene" class="circle" id="prev">‹</button><button aria-label="Next scene" class="circle" id="next">›</button></div></div>
+</section>
+<section id="A" class="act" data-title="The partnership" data-model="skyline">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot0.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The partnership</div><h2>Five weeks to launch.<br><em>One growth partner.</em></h2><p class="lead">Prepared for Anil Muthyala and Sujith Menon, VPG<br>Launch window · 29 January to 6 February 2027</p><div class="cols">
+<div><h3>Who does what</h3>
+<ul><li><b>Veloscope</b> runs social media and paid campaigns, produces the films, builds the websites and sets up the sales CRM.</li>
+<li><b>VPG</b> approves content, owns the accounts and follows up with buyers from the first enquiry to the visit and booking.</li>
+<li><b>Dennis</b> supplies the brand identity, design system and templates. Veloscope adapts them for digital channels.</li></ul></div>
+<div><h3>What VPG gets in 90 days</h3><ul>
+<li><b id="vidCount">60</b> videos, from 30-second reels to a launch-day panel<span id="pre">, with 30 live before launch</span></li>
+<li>8 social pages rebuilt and run daily, plus WhatsApp Business and Google Business Profile</li>
+<li>A project website with an interactive 3D tower and home explorer, live before launch</li>
+<li>A CRM that routes every lead to a salesperson in minutes and tracks it to booking</li>
+<li>A weekly dashboard showing cost per lead, per qualified lead and per site visit</li></ul></div></div>
+<div class="sum" id="sumCards"></div></div></section><section id="B" class="act" data-title="The campus" data-model="blueprint">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="home.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The campus</div><h2>What we know.<br><em>What needs confirmation.</em></h2><div class="cols">
+<div class="card"><div class="big">108</div><p>premium 3 BHK corner homes in three blocks, about 1,850 sq ft each, with four homes on each floor</p></div>
+<div class="card"><div class="big">~1 lakh</div><p>sq ft of retail, dining and managed offices on the same campus, offered on sale-and-leaseback</p></div>
+<div class="card"><div class="big">₹2.78 Cr</div><p>indicative base price per home, at ₹15,000 per sq ft of super built-up area</p></div>
+<div class="card"><div class="big">215 ft</div><p>of frontage on Whitefield Main Road, 0.8 km from Nexus Whitefield and 3.3 km from ITPB</p></div></div>
+<h3>What the brief confirms</h3>
+<div class="ledger" tabindex="0"><table><thead><tr><th>Topic</th><th>Status</th><th>Our understanding</th></tr></thead><tbody>
+<tr><td>Developer track record</td><td><span class="pill v">VPG BRIEF</span></td><td>Building since 2011: over 2 million sq ft delivered, 1,200+ families, every project on time, debt-free, VPG teams stay on for facility management</td></tr>
+<tr><td>Brand</td><td><span class="pill v">VPG BRIEF</span></td><td>VPG as one platform: Live (Residences), Work (Commercial), Stay (Hospitality), Grow (Services)</td></tr>
+<tr><td>RERA</td><td><span class="pill a">PENDING</span></td><td>Registration expected January 2027. Project price, units and booking calls-to-action go live only after the number is issued.</td></tr>
+<tr><td>Ad budget</td><td><span class="pill v">VPG BRIEF</span></td><td>About ₹5 lakh a month, paid from VPG's own ad accounts</td></tr>
+<tr><td>Unit mix</td><td><span class="pill a">TO CONFIRM</span></td><td>The information pack lists 108 homes for sale. The RFP mentions some hotel apartments under an operator model. We have planned for both.</td></tr>
+<tr><td>Priority audience</td><td><span class="pill a">TO CONFIRM</span></td><td>We assume home buyers first for the residences, and investors and occupiers for the commercial building. Channel partners and NRIs sit across both.</td></tr>
+<tr><td>Design interface</td><td><span class="pill a">TO CONFIRM</span></td><td>Dennis supplies the brand system, templates and key visuals. Veloscope adapts them for social, video and web UI.</td></tr>
+<tr><td>Current digital estate</td><td><span class="pill a">TO CONFIRM</span></td><td>Internal team in place, with social and marketing running at low activity. Website, CRM and sales-team size to be reviewed in the first week.</td></tr>
+</tbody></table></div></div></section><section id="C" class="act" data-title="The engagement model" data-model="stack">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot4.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The engagement model</div><h2>Open book.<br><em>Cost plus a fair fee.</em></h2><p>VPG can review the hours, costs and invoices behind each bill. The team fee and production charge are calculated separately.</p>
+<div class="formula"><span>Actual team cost<br><small class="mute">monthly salary × share of time assigned to VPG</small></span><b>+</b><span>30% overhead recovery<br><small class="mute">workspace, kit, software, benefits</small></span><b>+</b><span>20% partnership fee<br><small class="mute">on salary plus overheads</small></span><b>+</b><span>Production at actuals<br><small class="mute">+10% handling</small></span></div>
+<div class="cols">
+<div class="card"><h3 style="margin-top:0">Every month</h3><ul><li>Monthly estimate approved in advance</li><li>Timesheet-backed actuals statement by the 5th</li><li>Difference carried into the next invoice</li><li>Vendor invoices attached for every pass-through item</li></ul></div>
+<div class="card"><h3 style="margin-top:0">Roles and approvals</h3><ul><li><b>VPG:</b> one marketing approver, one sales/CRM owner, CEO/COO at monthly reviews</li><li><b>Veloscope:</b> Engagement Director (strategy), Project Manager (daily single point of contact)</li><li><b>Dennis:</b> design system and key visuals</li></ul></div>
+<div class="card"><h3 style="margin-top:0">Review cadence</h3><ul><li>Daily stand-up in launch weeks (15 min)</li><li>Weekly performance and content review</li><li>Monthly management review with CEO/COO</li><li>Day 90 partnership review</li></ul></div></div></div></section><section id="D" class="act" data-title="Positioning" data-model="helix">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="garden.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Positioning</div><h2>One story,<br><em id="ways">told sixty ways.</em></h2><h3>A day at Center of Whitefield</h3>
+<p class="mute">Start with a morning on the balcony. Follow the resident downstairs to work, then back to meet friends for dinner. Each film uses Dennis’s visual identity and gives the viewer a reason to visit.</p>
+<div class="thread">
+<div><small>MARKET INSIGHT</small><p>Show buyers how living, working and dining on one campus could change their daily routine.</p></div>
+<div><small>VPG DIFFERENCE</small><p>VPG builds, then stays to run the building. One accountable partner for life.</p></div>
+<div><small>PROPOSITION</small><p>Live, work and stay at the centre of it all. 108 corner homes over a campus of shops and offices.</p></div>
+<div><small>PRICE LOGIC</small><p>At an indicative ₹15,000 per sq ft, show what the buyer gets. The draft includes a corner layout, 3 m ceilings and two parking spaces.</p></div>
+<div><small>CALL TO ACTION</small><p>After RERA registration, invite buyers to explore a floor, ask a question on WhatsApp or book a visit.</p></div></div></div></section><section id="video" class="act" data-title="Video programme" data-model="lens">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot1.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Video programme</div><h2>Whitefield<br><em>on film.</em></h2><div style="margin:6px 0 12px"><span class="seg" id="optSeg3"><button data-o="full" class="on">Launch Full · 60 videos</button><button data-o="core">Launch Core · 36 videos</button></span></div><p id="conflict" hidden>The Core plan includes 36 videos. The mix of formats is subject to approval.</p><p class="mute"><span id="formatHelp">Choose a format to see its monthly schedule.</span></p>
+<div class="legend" id="legend"></div>
+<div class="wall" id="wall"></div>
+<div class="cols" style="margin-top:20px">
+<div class="card"><h4 style="margin:0;color:var(--gold2)">SERIES · Whitefield in 60 seconds</h4><p>One street, school, office park or café a week, shot fast and local. It builds the location story before RERA allows project claims.</p></div>
+<div class="card"><h4 style="margin:0;color:var(--gold2)">SERIES · Built different: the VPG way</h4><p>Site-floor stories with engineers, architects and facility teams. Proof of the "we stay" promise, told by the people who keep it.</p></div>
+<div class="card"><h4 style="margin:0;color:var(--gold2)">SERIES · The ₹2.78 Cr question</h4><p>Honest buyer and investor explainers: carpet versus super built-up area, yield, sale-and-leaseback, home loans and what really drives price.</p></div>
+<div class="card"><h4 style="margin:0;color:var(--gold2)">SERIES · Corner office, corner home</h4><p>Day-in-the-life films of a family that lives, works and dines on one campus. This is the hero idea, cut for every platform.</p></div></div></div></section><section id="ideasScene" class="act" data-title="The creative slate" data-model="reel">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot3.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The creative slate</div><h2>Twelve stories.<br><em>One address.</em></h2><div class="ledger" tabindex="0"><table><thead><tr><th>Working title</th><th>Hook</th><th>Format</th></tr></thead><tbody id="ideas"></tbody></table></div></div></section><section id="monthlyScene" class="act" data-title="Monthly deliverables" data-model="calendar">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot2.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Monthly deliverables</div><h2>The production<br><em>calendar.</em></h2><div style="margin:6px 0 12px"><span class="seg" id="optSeg1"><button data-o="full" class="on">Launch Full · 60 videos</button><button data-o="core">Launch Core · 36 videos</button></span></div>
+<div class="ledger" tabindex="0"><table><thead><tr><th>Deliverable</th><th class="n">Month 1</th><th class="n">Month 2</th><th class="n">Month 3</th><th>Review and support</th></tr></thead><tbody id="deliv"></tbody></table></div>
+<p class="mute" style="font-size:13.5px">Every video comes with a script, thumbnail, caption, hashtags and a scheduled slot. Reels are 9:16; long-form is 16:9 with vertical cut-downs. All footage and source files are handed to VPG.</p></div></section><section id="reach" class="act" data-title="Social, performance and SEO" data-model="signal">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot0.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Social, performance and SEO</div><h2>From first view<br><em>to site visit.</em></h2><div class="ledger" tabindex="0"><table><thead><tr><th>Platform</th><th>Role</th><th>What runs there</th></tr></thead><tbody>
+<tr><td>Instagram</td><td>Awareness and leads</td><td>Reels, carousels, stories, lead ads, retargeting</td></tr>
+<tr><td>YouTube</td><td>Search, depth and trust</td><td>Hero films, features, explainers, the launch panel, Shorts</td></tr>
+<tr><td>LinkedIn</td><td>Investors, corporates, channel partners</td><td>Leadership voice (Anil, Sujith), market insight, commercial leasing</td></tr>
+<tr><td>Facebook</td><td>Reach and retargeting</td><td>Lead ads, event promotion, reels</td></tr>
+<tr><td>Google Search and Display</td><td>High-intent demand</td><td>"3 BHK Whitefield" and "commercial space Whitefield" search, plus remarketing</td></tr>
+<tr><td>WhatsApp Business</td><td>Nurture and channel partners</td><td>Catalogue, broadcasts, site-visit booking, broker kit</td></tr>
+<tr><td>Google Business Profile</td><td>Local discovery</td><td>Sales gallery listing, reviews, directions</td></tr></tbody></table></div>
+<p>Media spend (about ₹5 lakh a month) is paid directly from VPG's own Meta and Google accounts. Veloscope charges no media commission.</p>
+
+<h3 style="margin-top:40px">What we measure</h3>
+<div class="cols">
+<div class="card"><b>Attract</b><p class="mute">Reach, video views, followers, website sessions</p></div>
+<div class="card"><b>Capture</b><p class="mute">Leads by source, cost per lead, WhatsApp chats</p></div>
+<div class="card"><b>Qualify</b><p class="mute">Qualified leads, cost per qualified lead, first-response time</p></div>
+<div class="card"><b>Convert</b><p class="mute">Site visits, cost per site visit, bookings attributed by source</p></div></div>
+<p class="mute">Targets are set jointly on Day 15, once we have the baseline, the inventory plan and the sales team's capacity.</p></div></section><section id="E" class="act" data-title="Interactive experience" data-model="explore">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="dusk.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Interactive experience</div><h2>Let them pick<br><em>their floor.</em></h2><p>Drag to rotate the model. Select a block and floor to explore a sample view.</p><div id="stage"><div id="world"><div id="ground"></div></div><button id="reset">Reset view</button></div><div id="blocks" class="tabs"></div><div class="row"><label for="floor">Floor <strong id="level"></strong></label><input type="range" id="floor" min="1" max="9" value="6"></div>
+<h3 id="view"></h3><p>Four corner homes per floor · 3 BHK<br>Approx. 1,850 sq ft per home · Two car parks</p><small>Concept model and illustrative views based on draft information. Pending RERA registration.</small><p>The planned site will let buyers check availability and book a visit.</p></div></section><div id="suite"><div class="suiteNote"><small>06 &nbsp; / &nbsp; CORNER RESIDENCE</small><span>Block A</span><i></i></div></div><section id="techScene" class="act" data-title="Marketing technology" data-model="network">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot2.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Marketing technology</div><h2>Behind the <em>experience.</em></h2><h3 style="margin-top:40px">Four separately budgeted work packages</h3><p class="mute">Each range shows the estimated cost and upper cap before GST. Open a package to review its scope, dependencies and timeline. VPG pays by milestone.</p>
+<div class="tech" id="tech"></div>
+<h3>Third-party costs, paid directly by VPG</h3>
+<div class="ledger" tabindex="0"><table><thead><tr><th>Item</th><th>Basis</th><th class="n">Estimate</th></tr></thead><tbody id="third"></tbody></table></div></div></section><section id="F" class="act" data-title="The 90-day pilot" data-model="clock">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot0.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The 90-day pilot</div><h2>From kick-off to launch,<br><em>then proof.</em></h2><p>Proposed kick-off · 22 December 2026<br>Launch window · 29 January to 6 February 2027</p><div id="journey"></div></div></section><section id="G" class="act" data-title="The team" data-model="orbit">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot3.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">The team</div><h2>A core team.<br><em>A launch crew.</em></h2><p>Your project manager is the day-to-day contact. These allocations show the launch month. One full-time equivalent (FTE) represents one person working full time.</p>
+<div class="org" id="org"></div>
+<p class="mute" style="font-size:13.5px">Named team members and CVs will be shared before signing. Freelancers are used only with VPG's prior approval, and Veloscope remains fully responsible for their work.</p></div></section><section id="H" class="act" data-title="Governance" data-model="steps">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot4.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Governance</div><h2>Clear owners.<br><em>Fast approvals.</em></h2><div class="cols">
+<div class="card"><h3 style="margin-top:0">Approval deadlines</h3><ol><li>Monthly calendar approved by the 25th</li><li>Scripts: 24-hour VPG turnaround</li><li>First cut: 48 hours</li><li>Final approval, then publishing</li></ol><p class="mute">During launch weeks, approvals happen on WhatsApp in a dedicated group.</p></div>
+<div class="card"><h3 style="margin-top:0">Escalation</h3><ol><li>Project Manager ↔ VPG coordinator, same day</li><li>Engagement Director ↔ VPG marketing head, within 24 hours</li><li>Veloscope founder ↔ VPG COO, within 48 hours</li></ol></div>
+<div class="card"><h3 style="margin-top:0">VPG accounts and assets</h3><ul><li>Social pages, ad accounts, analytics, domains and the CRM, all registered in VPG's name</li><li>All customer data</li><li>All deliverables, raw footage and source files, on payment</li></ul></div></div></div></section><section id="I" class="act" data-title="Investment · INR excluding GST" data-model="coins">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot5.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Investment · INR excluding GST</div><h2>Every rupee,<br><em>on the table.</em></h2><div style="margin:6px 0 16px"><span class="seg" id="optSeg2"><button data-o="full" class="on">Launch Full · 60 videos</button><button data-o="core">Launch Core · 36 videos</button></span></div><div id="estimate"></div><h3>One-time setup</h3>
+<div class="ledger" tabindex="0"><table><tbody id="setup"></tbody></table></div>
+<h3>Monthly services</h3>
+<div class="ledger" tabindex="0"><table><thead><tr><th>Component</th><th class="n">Month 1</th><th class="n">Month 2</th><th class="n">Month 3</th><th class="n">90 days</th></tr></thead><tbody id="monthly"></tbody></table></div></div></section><section id="ratesScene" class="act" data-title="Team allocation" data-model="bars">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot3.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Team allocation</div><h2>Who works<br><em>on what.</em></h2><div style="margin:6px 0 12px"><span class="seg" id="optSeg4"><button data-o="full" class="on">Launch Full · 60 videos</button><button data-o="core">Launch Core · 36 videos</button></span></div><h3>Monthly rates and time allocation</h3><p>Each rate includes 30% overheads. A full-time equivalent (FTE) of 0.5 means half the monthly rate. The partnership fee is shown separately in the cost breakdown.</p>
+<div class="ledger" tabindex="0"><table><thead><tr><th>Role</th><th class="n">Monthly rate</th><th class="n">Month 1 FTE</th><th class="n">Month 2 FTE</th><th class="n">Month 3 FTE</th></tr></thead><tbody id="rates"></tbody></table></div></div></section><section id="summaryScene" class="act" data-title="Investment summary" data-model="pie">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="home.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Investment summary</div><h2>The full<br><em>90 days.</em></h2><div style="margin:6px 0 12px"><span class="seg" id="optSeg5"><button data-o="full" class="on">Launch Full · 60 videos</button><button data-o="core">Launch Core · 36 videos</button></span></div><div class="ledger" tabindex="0"><table><thead><tr><th>Particulars</th><th class="n">Amount</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p class="mute" style="font-size:13.5px">Monthly services are billed in advance on the approved estimate and reconciled to actuals the following month. Marketing technology is billed by milestone against the cap. Production costs are passed through at actuals, with vendor invoices, plus 10% handling. Ad spend, licences, messaging and hosting are paid directly by VPG.</p></div></section><section id="J" class="act" data-title="Assumptions and exclusions" data-model="planes">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot2.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Assumptions and exclusions</div><h2>The fine print,<br><em>in plain words.</em></h2><div class="cols"><div><h3>Assumptions</h3><ul>
+<li>Kick-off on 22 December 2026; launch window 29 Jan – 6 Feb 2027</li>
+<li>Project-specific marketing starts only after RERA registration. If RERA moves, the launch plan moves with it.</li>
+<li>Renders, floor plans and 3D files available from 23 December 2026</li>
+<li>Dennis delivers the design system and templates by Day 7</li>
+<li>VPG approves within the agreed turnarounds; allocated team time is billed even if approvals are delayed</li>
+<li>Two revision rounds per deliverable (three for hero films and the website)</li>
+<li>Shoots within Bengaluru; up to 13 shoot days for Full or 9 for Core over 90 days</li></ul></div>
+<div><h3>Not included</h3><ul>
+<li>Brand identity, logo, brochure, outdoor, print and collateral design (Dennis)</li>
+<li>Mascot, events, printing and fabrication</li>
+<li>Media spend, CRM licences, WhatsApp messaging, hosting</li>
+<li>3D CGI walkthrough film and the market and pricing report (offered as options)</li>
+<li>Kannada and Hindi versions (optional)</li>
+<li>Travel outside Bengaluru</li>
+<li><b>Sales, bookings or revenue are not guaranteed.</b> Veloscope owns digital execution; VPG owns sales follow-up, site visits and closure.</li></ul></div></div></div></section><section id="K" class="act" data-title="Terms" data-model="knot">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot5.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Terms</div><h2>Simple terms,<br><em>built for trust.</em></h2><div class="cols">
+<div class="card"><b>Term</b><p>A 90-day minimum, then month to month with 30 days' notice</p></div>
+<div class="card"><b>Payment</b><p>Setup fee and Month 1 estimate before kick-off. Monthly estimates are billed in advance and reconciled to actuals. Technology is billed by milestone.</p></div>
+<div class="card"><b>Ownership</b><p>VPG owns its data, accounts and all deliverables and source files on payment. Veloscope keeps its pre-existing tools, frameworks and code libraries, with a perpetual licence for VPG to use them in VPG's deliverables.</p></div>
+<div class="card"><b>Audit</b><p>VPG can audit timesheets and vendor invoices quarterly. Salary records are shared under NDA.</p></div>
+<div class="card"><b>Changes</b><p>Team allocation can change with 15 days' notice. New scope is quoted on the same basis.</p></div>
+<div class="card"><b>Review</b><p>A Day 90 review of results, the commercial terms and the Phase 3 plan</p></div></div></div></section><section id="L" class="act" data-title="Beyond the launch" data-model="city">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="shot0.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Beyond the launch</div><h2>The first campus.<br><em>Then the portfolio.</em></h2><p>From month four, the same team and systems extend to VPG's other projects and divisions: Residences, Commercial, Hospitality, Services, and the new asset classes VPG is moving into. That means one CRM, one content engine and one dashboard across the group.</p>
+<div class="cols"><div class="card"><div class="big" id="p3">₹10 L</div><p>estimated monthly cost for the ongoing team from month four, before GST</p></div>
+<div class="card"><div class="big">Quarterly</div><p>targets set and reviewed with VPG leadership</p></div>
+<div class="card"><div class="big">Preferred</div><p>partner arrangement, without exclusivity. We keep the work by earning it.</p></div></div></div></section><section id="M" class="act" data-title="Next steps" data-model="portal">
+ <div class="vista" aria-hidden="true"><img loading="lazy" src="garden.webp" alt=""><div class="shade"></div><div class="art"><canvas></canvas></div></div>
+ <div class="script"><div class="label">Next steps</div><h2>“A developer’s promise usually ends at handover. <em>Ours begins there.”</em></h2><p class="mute">VPG's own words. We'd like to build a partnership the same way: open book, accountable, and still here after the launch.</p>
+<h3>Before the launch</h3><ol><li>Confirm the open questions: unit mix, priority audience, Full or Core, design hand-off with Dennis</li><li>Sign the engagement letter and release the mobilisation payment</li><li>Hold the proposed kick-off workshop on 22 December 2026</li></ol></div></section><footer><div class="signoff"><span class="partners"><img class="vpgMark" src="vpg.png" width="180" height="85" alt="VPG"><i aria-hidden="true"></i><span class="veloLock"><img src="veloscope.png" width="42" height="42" alt=""><b>VELO<span>SCOPE</span></b></span></span><a href="#overview">Back to top <span aria-hidden="true">↑</span></a></div><div class="disclosure"><strong>Confidential proposal for VPG · December 2026</strong><p>Concept imagery. Figures are estimates under a cost-plus, open-book model and exclude GST. Project facts are from VPG's draft materials and are subject to RERA registration.</p></div></footer>
+</main><dialog id="film" aria-label="Whitefield launch film"><div id="frames"></div><div class="filmBrand"><span class="partners"><img class="vpgMark" src="vpg.png" width="180" height="85" alt="VPG"><i aria-hidden="true"></i><span class="veloLock"><img src="veloscope.png" width="42" height="42" alt=""><b>VELO<span>SCOPE</span></b></span></span></div><button class="close">Close ×</button><div class="controls"><button id="pause">Pause</button><input type="range" id="seek" min="0" max="24" step=".01" aria-label="Film position"><button id="sound">Sound off</button></div></dialog>
+<dialog id="directory" aria-label="Chapters"><button class="close">Close ×</button><span class="partners"><img class="vpgMark" src="vpg.png" width="180" height="85" alt="VPG"><i aria-hidden="true"></i><span class="veloLock"><img src="veloscope.png" width="42" height="42" alt=""><b>VELO<span>SCOPE</span></b></span></span><div class="label">Center of Whitefield</div><div id="links"></div></dialog><script src="data.js?v=15"></script><script src="app.js?v=13"></script><script src="motion.js?v=15"></script><script src="brief.js?v=15"></script><script type="module">if(!matchMedia("(prefers-reduced-motion:reduce)").matches)import("./campus.js").catch(console.error)</script></body></html>
